@@ -1,0 +1,28 @@
+{
+  "name": "google-blog-automation",
+  "version": "1.0.0",
+  "description": "Automated Google Blog posting system with Google Trends integration",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node src/test.js"
+  },
+  "keywords": [
+    "google-blog",
+    "automation",
+    "google-trends",
+    "blogger",
+    "content-generation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "google-trends-api": "^5.1.0",
+    "googleapis": "^128.0.0",
+    "openai": "^4.20.1"
+  }
+}

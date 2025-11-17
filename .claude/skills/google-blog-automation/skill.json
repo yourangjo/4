@@ -1,0 +1,35 @@
+{
+  "name": "google-blog-automation",
+  "version": "1.0.0",
+  "description": "Automates Google Blog posting with Google Trends integration and AI content generation",
+  "author": "Claude",
+  "tags": ["automation", "blogging", "google-trends", "content-generation"],
+  "requirements": {
+    "node": ">=18.0.0",
+    "packages": [
+      "axios",
+      "dotenv",
+      "google-trends-api",
+      "googleapis",
+      "openai"
+    ]
+  },
+  "configuration": {
+    "env_file": ".env",
+    "required_keys": [
+      "GOOGLE_CLIENT_ID",
+      "GOOGLE_CLIENT_SECRET",
+      "GOOGLE_REFRESH_TOKEN",
+      "BLOGGER_BLOG_ID",
+      "OPENAI_API_KEY"
+    ]
+  },
+  "commands": {
+    "setup": "Setup configuration and authenticate with Google",
+    "run": "Run the automation once",
+    "start": "Start continuous automation",
+    "trends": "Fetch current Google Trends",
+    "generate": "Generate content from trends",
+    "post": "Post generated content to blog"
+  }
+}
